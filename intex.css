@@ -1,3 +1,38 @@
 body{
     background-color: rgb(16, 31, 19);
+    margin: 0;
+}
+header{
+    color: cadetblue;
+    display: flex;
+    flex-direction: column;
+    font-size: xx-large;
+    font-family: fantasy;
+    align-items: center;
+}
+.wildlist{
+    color: cadetblue;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.poster{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+   margin: 0;
+    
+}
+.list{
+    width: 30vw;
+    height: 25vh;
+    background-color: azure;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+    
+    border-radius: 10px;
+    margin: 20px;
 }
