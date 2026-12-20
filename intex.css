@@ -27,12 +27,24 @@ header{
 .list{
     width: 30vw;
     height: 25vh;
-    background-color: azure;
+    background-image: url(forest.jpg);
+    background-size: contain;
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items:center;
-    
+    font-size: 80px;
     border-radius: 10px;
     margin: 20px;
+    color: rgba(255, 255, 255, 0.85);
+}
+#list1 img {
+    width: 30vw;
+    height: 25vh;
+    border-radius: 20px;
+    background-position: center;
+}
+a{
+    color: cadetblue;
+    text-decoration:none;
 }
