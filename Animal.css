@@ -31,54 +31,105 @@ header {
     justify-content: center;
     align-items: center;
 }
-.box:hover {
-    transform: scale(1.3);
-    z-index: 2;}
+
 #animal1{
     background-image: url(tiger.jpg);
     background-size: cover;
     color: aquamarine;
 }
+#animal1:hover{
+    font-size: xx-large;
+    transform: scale(1.2) translate(50px);
+}
 #animal2{
     background-image:url(Okapi.jpg) ;
     color: chocolate;
-    background-size: cover;}
+    background-size: cover;
+}
+#animal2:hover{
+    font-size: xx-large;
+    transform: scale(1.2);   
+}
  
 #animal3{
     background-image: url(Tapir.jpg);
     background-size: cover;
     color: cornflowerblue;
 }    
+#animal3:hover{
+    font-size: xx-large;
+    transform: scale(1.2) translate(-50px);
+    
+}
 
 #animal4{
     background-image:url(Sumatran\ Rhinoceros.jpg) ;
     background-size: cover;
 }
+#animal4:hover{
+    font-size: xx-large;
+    transform: scale(1.2) translate(50px);
+}
 #animal5{
     background-image: url(Western\ Lowland\ Gorilla.jpg);
     background-size: cover;
+}
+#animal5:hover{
+    font-size: xx-large;
+    transform: scale(1.2);   
 }
 #animal6{
     background-image:url(Jaguar.jpg) ;
     background-size: cover;
 }
+#animal6:hover{
+    font-size: xx-large;
+    transform: scale(1.2) translate(-50px);
+    
+}
 #animal7{
     background-image:url(South-American\ Coati.jpg) ;
     background-size: cover;
+}
+#animal7:hover{
+    font-size: xx-large;
+    transform: scale(1.2);   
+}
+#animal7:hover{
+    font-size: xx-large;
+    transform: scale(1.2) translate(50px);
 }
 #animal8{
     background-image:url(Spider\ Monkey.jpg) ;
     background-size: cover;
 }
+#animal8:hover{
+    font-size: xx-large;
+    transform: scale(1.2);   
+}
 #animal9{
     background-image:url(Three-toed\ Sloth.jpg) ;
     background-size: cover;
+}
+#animal9:hover{
+    font-size: xx-large;
+    transform: scale(1.2) translate(-50px);
+    
 }
 #animal0{
     background-image:url(The\ kinkajou\ \(Potos\ flavus\).jpg) ;
     background-size: cover;
 }
+#animal0:hover{
+    font-size: xx-large;
+    transform: scale(1.2) translate(50px);
+}
 #animal11{
     background-image: url(King\ Colobus.jpg);
     background-size: cover;
+}
+#animal11:hover{
+    font-size: xx-large;
+    transform: scale(1.2) ;
+    
 }
