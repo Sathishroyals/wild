@@ -2,7 +2,38 @@ body {
     margin: 0;
     padding: 20px;
 }
-
+.s1{
+    color: blueviolet;
+    background-color: #71951E;
+    font-size: 80px;
+    font-weight: bolder;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.s2{
+    color:#D5E8E6 ;
+    background-color: #FF7171;
+    font-size: 75px;
+    font-weight: bolder;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.s3{
+    color: #FF9D50;
+    background-color: #cc2594b9;
+    font-size: 80px;
+    font-weight: bolder;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.s4{
+    color: #760031;
+    background-color: #C1EBE9;
+    font-size: 75px;
+    font-weight: bolder;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
 header {
     width: 100%;
     text-align: center;
@@ -10,7 +41,7 @@ header {
     padding: 20px;
     box-sizing: border-box;
     margin-bottom: 30px;
-    font-size: 80px;
+    
 }
 
 .box-container {
@@ -25,36 +56,50 @@ header {
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid white;
     border-radius: 15px;
-    transition: transform 0.5s ease;
+    transition: transform 1s ease-in-out;
     overflow: hidden;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items:flex-start;
+    color: #C1EBE9;
+}
+.B{
+     color: rgba(231, 216, 216, 0.9);
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    border-color: rgb(from color r g b);
+    transition: 1s ease-in-out;
+    box-shadow: rgba;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
 }
 
 #animal1{
     background-image: url(tiger.jpg);
     background-size: cover;
-    color: aquamarine;
+    
 }
 #animal1:hover{
     font-size: xx-large;
     transform: scale(1.2) translate(50px);
+    
 }
 #animal2{
     background-image:url(Okapi.jpg) ;
-    color: chocolate;
+    
     background-size: cover;
 }
 #animal2:hover{
     font-size: xx-large;
+    
     transform: scale(1.2);   
 }
  
 #animal3{
     background-image: url(Tapir.jpg);
     background-size: cover;
-    color: cornflowerblue;
+    
 }    
 #animal3:hover{
     font-size: xx-large;
