@@ -1,0 +1,101 @@
+body{
+    margin: 0%;
+    background-color: cornflowerblue;
+}
+header{
+    font-size: 95px;
+    text-align: center;
+    
+}
+#s1{
+    color:#ECE8AF;
+    background-color: #889063;
+    font-size: 100px;
+    font-weight:bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#s2{
+    color: #637545;
+    background-color: #EBEBD8;
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#s3{
+    transition: 2s ease-in-out;
+    display: inline-block;
+    transform: rotate(-10deg);
+    font-size: 100px;
+    color: #FFCB3D;
+    background-color: #15370D;
+    font-weight: bolder;
+    font-family: 'Times New Roman', Times, serif;
+}
+#s3:hover{
+    transform: rotate(10deg);
+    color: #EBEBD8;
+}
+#s4{
+    color: #D98327;
+    background-color: #ECE8AF;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.box{
+    margin-top: 10vh;
+    width: 350px;
+    height: 180px;
+    background: rgba(219, 216, 216, 0.904);
+    border: 5px solid white;
+    border-radius: 15px;
+    transition: 1.5s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    
+#box-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    
+}
+#b1{
+    
+}
+#b1:hover{
+    border-color: rgb(123, 184, 32);
+    font-size: xx-large;
+    transform: scale(1.2) translate(50px);
+}
+#b2{
+
+}
+#b2:hover{
+    border-color: greenyellow;
+    font-size: xx-large;
+    transform: scale(1.2);
+}
+#b3{
+
+}
+#b3:hover{
+    border-color:greenyellow;
+    font-size: xx-large;
+    transform: scale(1.2) translate(-50px);
+}
+#b4{
+
+}
+#b4:hover{
+    border-color: greenyellow;
+    font-size: xx-large;
+    transform: scale(1.2),translate(50px);
+}
+#b5{
+
+}
+#b5:hover{
+   border-color:greenyellow;
+    font-size: xx-large;
+    transform: scale(1.2) ; 
+}
