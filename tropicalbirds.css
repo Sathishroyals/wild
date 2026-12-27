@@ -158,3 +158,54 @@ header{
     font-size: xx-large;
     transform: scale(1.2) ; 
 }
+
+/* Left Bird */
+.bird-icon-left {
+    position: absolute;
+    top: 0px;
+    left: 10px;
+    z-index: 10;
+}
+
+.bird-icon-left img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* Right Bird */
+.bird-icon-right {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+}
+
+.bird-icon-right img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    transform: scaleX(-1);
+}
+.bird-icon-left,
+.bird-icon-right,
+header {
+    animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+@media (max-width: 768px) {
+    .bird-icon-left img,
+    .bird-icon-right img {
+        width: 80px;
+        height: 80px;
+    }
+}
