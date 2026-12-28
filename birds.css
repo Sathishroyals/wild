@@ -1,0 +1,254 @@
+
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: rgba(59, 78, 78, 0.664);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+#header {
+    text-align: center;
+    font-size: 75px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    color: white;
+    letter-spacing: 3px;
+}
+
+/* HEADER LETTER COLORS */
+#s1, #s3 {
+    color: #D98327;
+}
+
+/* 3D BIRD LEFT */
+.bird-icon-left {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 150px;
+    z-index: 10;
+}
+
+.bird-icon-left img {
+    width: 100%;
+    object-fit: contain;
+}
+
+/* 3D BIRD RIGHT */
+.bird-icon-right {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 150px;
+    z-index: 10;
+}
+
+.bird-icon-right img {
+    width: 100%;
+    object-fit: contain;
+}
+
+/* POSTER */
+#poster {
+    width: 80%;
+    height: 400px;
+    margin: 30px auto;
+    background-image: url("birds-poster.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    border: 2px solid rgba(255,255,255,0.5);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* TOPIC */
+#topic {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+    margin: 45px 0 25px;
+}
+
+/* PARAGRAPH CONTAINER */
+.para {
+    width: 85%;
+    margin: 20px auto 40px;
+    padding: 30px;
+
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* PARAGRAPH TEXT */
+.paragraph {
+    color: white;
+    font-size: 19px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* BIRD GRID CONTAINER */
+#box-container {
+    width: 100%;
+    padding: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* BIRD CARD */
+.box {
+    min-width: 0;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    background: rgba(255,255,255,0.10);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 15px;
+
+    color: white;
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+/* BIRD IMAGE */
+.box img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+}
+
+/* BIRD NAME */
+.box h3 {
+    width: 100%;
+    padding: 15px 5px 5px;
+
+    font-size: 17px;
+    line-height: 1.5;
+    color: white;
+}
+
+/* CARD HOVER */
+.box:hover {
+    transform: translateY(-8px);
+    background: rgba(255,255,255,0.22);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+    border-color: rgba(255,255,255,0.7);
+}
+
+/* IMAGE ZOOM */
+.box img:hover {
+    transform: scale(1.08);
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+
+    #box-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #header {
+        font-size: 55px;
+    }
+
+    .bird-icon-left,
+    .bird-icon-right {
+        width: 110px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+
+    #box-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 10px;
+    }
+
+    #header {
+        font-size: 40px;
+    }
+
+    #poster {
+        width: 95%;
+        height: 250px;
+    }
+
+    .para {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .paragraph {
+        font-size: 16px;
+    }
+
+    #topic {
+        font-size: 25px;
+    }
+
+    .box img {
+        height: 160px;
+    }
+
+    .box h3 {
+        font-size: 14px;
+    }
+
+    .bird-icon-left,
+    .bird-icon-right {
+        width: 65px;
+        top: 5px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 400px) {
+
+    #box-container {
+        grid-template-columns: 1fr;
+    }
+
+    #header {
+        font-size: 32px;
+    }
+
+    .box img {
+        height: 220px;
+    }
+}
