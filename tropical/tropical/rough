@@ -1,0 +1,232 @@
+
+<div class="tropical-animals-container">
+
+    <!-- ================= MAMMALS ================= -->
+    <div class="animal-category mammals-category" id="mammals">
+        <h2 class="category-title">MAMMALS</h2>
+
+        <div class="animal-card mammal" id="jaguar">Jaguar</div>
+        <div class="animal-card mammal" id="bengal-tiger">Bengal Tiger</div>
+        <div class="animal-card mammal" id="leopard">Leopard</div>
+        <div class="animal-card mammal" id="clouded-leopard">Clouded Leopard</div>
+        <div class="animal-card mammal" id="ocelot">Ocelot</div>
+        <div class="animal-card mammal" id="margay">Margay</div>
+        <div class="animal-card mammal" id="sloth">Sloth (Two-toed & Three-toed)</div>
+        <div class="animal-card mammal" id="capybara">Capybara</div>
+        <div class="animal-card mammal" id="tapir">Tapir</div>
+        <div class="animal-card mammal" id="okapi">Okapi</div>
+        <div class="animal-card mammal" id="african-forest-elephant">African Forest Elephant</div>
+        <div class="animal-card mammal" id="asian-elephant">Asian Elephant</div>
+        <div class="animal-card mammal" id="hippopotamus">Hippopotamus</div>
+        <div class="animal-card mammal" id="pygmy-hippopotamus">Pygmy Hippopotamus</div>
+        <div class="animal-card mammal" id="gorilla">Gorilla</div>
+        <div class="animal-card mammal" id="chimpanzee">Chimpanzee</div>
+        <div class="animal-card mammal" id="bonobo">Bonobo</div>
+        <div class="animal-card mammal" id="orangutan">Orangutan</div>
+        <div class="animal-card mammal" id="gibbon">Gibbon</div>
+        <div class="animal-card mammal" id="howler-monkey">Howler Monkey</div>
+        <div class="animal-card mammal" id="spider-monkey">Spider Monkey</div>
+        <div class="animal-card mammal" id="capuchin-monkey">Capuchin Monkey</div>
+        <div class="animal-card mammal" id="squirrel-monkey">Squirrel Monkey</div>
+        <div class="animal-card mammal" id="tamarin">Tamarin</div>
+        <div class="animal-card mammal" id="marmoset">Marmoset</div>
+        <div class="animal-card mammal" id="mandrill">Mandrill</div>
+        <div class="animal-card mammal" id="proboscis-monkey">Proboscis Monkey</div>
+        <div class="animal-card mammal" id="aye-aye">Aye-aye</div>
+        <div class="animal-card mammal" id="lemur">Lemur</div>
+        <div class="animal-card mammal" id="ring-tailed-lemur">Ring-tailed Lemur</div>
+        <div class="animal-card mammal" id="slow-loris">Slow Loris</div>
+        <div class="animal-card mammal" id="tarsier">Tarsier</div>
+        <div class="animal-card mammal" id="fruit-bat">Fruit Bat (Flying Fox)</div>
+        <div class="animal-card mammal" id="vampire-bat">Vampire Bat</div>
+        <div class="animal-card mammal" id="anteater">Anteater (Giant & Silky)</div>
+        <div class="animal-card mammal" id="armadillo">Armadillo</div>
+        <div class="animal-card mammal" id="pangolin">Pangolin</div>
+        <div class="animal-card mammal" id="sun-bear">Sun Bear</div>
+        <div class="animal-card mammal" id="binturong">Binturong (Bearcat)</div>
+        <div class="animal-card mammal" id="kinkajou">Kinkajou</div>
+        <div class="animal-card mammal" id="coati">Coati</div>
+        <div class="animal-card mammal" id="fossa">Fossa</div>
+        <div class="animal-card mammal" id="red-river-hog">Red River Hog</div>
+        <div class="animal-card mammal" id="peccary">Peccary</div>
+        <div class="animal-card mammal" id="agouti">Agouti</div>
+        <div class="animal-card mammal" id="tree-kangaroo">Kangaroo (Tree-kangaroo)</div>
+        <div class="animal-card mammal" id="cuscus">Cuscus</div>
+        <div class="animal-card mammal" id="sugar-glider">Sugar Glider</div>
+        <div class="animal-card mammal" id="platypus">Platypus (Tropical Northern Australia)</div>
+    </div>
+
+
+    <!-- ================= BIRDS ================= -->
+    <div class="animal-category birds-category" id="birds">
+        <h2 class="category-title">BIRDS</h2>
+
+        <div class="animal-card bird" id="toucan">Toucan (Toco, Keel-billed)</div>
+        <div class="animal-card bird" id="scarlet-macaw">Scarlet Macaw</div>
+        <div class="animal-card bird" id="hyacinth-macaw">Hyacinth Macaw</div>
+        <div class="animal-card bird" id="blue-yellow-macaw">Blue-and-yellow Macaw</div>
+        <div class="animal-card bird" id="harpy-eagle">Harpy Eagle</div>
+        <div class="animal-card bird" id="quetzal">Quetzal (Resplendent Quetzal)</div>
+        <div class="animal-card bird" id="hummingbird">Hummingbird</div>
+        <div class="animal-card bird" id="bird-of-paradise">Bird-of-Paradise</div>
+        <div class="animal-card bird" id="cassowary">Cassowary</div>
+        <div class="animal-card bird" id="hornbill">Hornbill (Great, Rhinoceros)</div>
+        <div class="animal-card bird" id="cockatoo">Cockatoo</div>
+        <div class="animal-card bird" id="african-grey-parrot">African Grey Parrot</div>
+        <div class="animal-card bird" id="amazon-parrot">Amazon Parrot</div>
+        <div class="animal-card bird" id="kingfisher">Kingfisher</div>
+        <div class="animal-card bird" id="hoatzin">Hoatzin</div>
+        <div class="animal-card bird" id="flamingo">Flamingo</div>
+        <div class="animal-card bird" id="ibis">Ibis (Scarlet Ibis)</div>
+        <div class="animal-card bird" id="secretarybird">Secretarybird</div>
+        <div class="animal-card bird" id="peafowl">Peafowl (Peacock)</div>
+        <div class="animal-card bird" id="weaverbird">Weaverbird</div>
+        <div class="animal-card bird" id="pitta">Pitta</div>
+        <div class="animal-card bird" id="sunbird">Sunbird</div>
+        <div class="animal-card bird" id="kookaburra">Kookaburra</div>
+        <div class="animal-card bird" id="crowned-crane">Crowned Crane</div>
+        <div class="animal-card bird" id="jacana">Jacana</div>
+        <div class="animal-card bird" id="shoebill">Shoebill</div>
+        <div class="animal-card bird" id="oilbird">Oilbird</div>
+        <div class="animal-card bird" id="motmot">Motmot</div>
+        <div class="animal-card bird" id="tanager">Tanager</div>
+        <div class="animal-card bird" id="manakin">Manakin</div>
+    </div>
+
+
+    <!-- ================= REPTILES ================= -->
+    <div class="animal-category reptiles-category" id="reptiles">
+        <h2 class="category-title">REPTILES</h2>
+
+        <div class="animal-card reptile" id="green-anaconda">Green Anaconda</div>
+        <div class="animal-card reptile" id="reticulated-python">Reticulated Python</div>
+        <div class="animal-card reptile" id="emerald-tree-boa">Emerald Tree Boa</div>
+        <div class="animal-card reptile" id="boa-constrictor">Boa Constrictor</div>
+        <div class="animal-card reptile" id="king-cobra">King Cobra</div>
+        <div class="animal-card reptile" id="black-mamba">Black Mamba</div>
+        <div class="animal-card reptile" id="bushmaster">Bushmaster</div>
+        <div class="animal-card reptile" id="fer-de-lance">Fer-de-lance</div>
+        <div class="animal-card reptile" id="gaboon-viper">Gaboon Viper</div>
+        <div class="animal-card reptile" id="green-tree-python">Green Tree Python</div>
+        <div class="animal-card reptile" id="komodo-dragon">Komodo Dragon</div>
+        <div class="animal-card reptile" id="green-iguana">Green Iguana</div>
+        <div class="animal-card reptile" id="chameleon">Chameleon (Veiled, Panther, Jackson's)</div>
+        <div class="animal-card reptile" id="gecko">Gecko (Tokay, Day Gecko)</div>
+        <div class="animal-card reptile" id="basilisk-lizard">Basilisk Lizard</div>
+        <div class="animal-card reptile" id="anole">Anole</div>
+        <div class="animal-card reptile" id="monitor-lizard">Monitor Lizard</div>
+        <div class="animal-card reptile" id="caiman">Caiman (Black, Spectacled)</div>
+        <div class="animal-card reptile" id="nile-crocodile">Nile Crocodile</div>
+        <div class="animal-card reptile" id="saltwater-crocodile">Saltwater Crocodile</div>
+        <div class="animal-card reptile" id="gharial">Gharial</div>
+        <div class="animal-card reptile" id="hawksbill-sea-turtle">Hawksbill Sea Turtle</div>
+        <div class="animal-card reptile" id="green-sea-turtle">Green Sea Turtle</div>
+        <div class="animal-card reptile" id="leatherback-sea-turtle">Leatherback Sea Turtle</div>
+        <div class="animal-card reptile" id="matamata-turtle">Matamata Turtle</div>
+        <div class="animal-card reptile" id="red-footed-tortoise">Red-footed Tortoise</div>
+        <div class="animal-card reptile" id="flying-draco-lizard">Flying Draco Lizard</div>
+        <div class="animal-card reptile" id="skink">Skink</div>
+    </div>
+
+
+    <!-- ================= AMPHIBIANS ================= -->
+    <div class="animal-category amphibians-category" id="amphibians">
+        <h2 class="category-title">AMPHIBIANS</h2>
+
+        <div class="animal-card amphibian" id="red-eyed-tree-frog">Red-eyed Tree Frog</div>
+        <div class="animal-card amphibian" id="poison-dart-frog">Poison Dart Frog (Blue, Strawberry, Golden)</div>
+        <div class="animal-card amphibian" id="glass-frog">Glass Frog</div>
+        <div class="animal-card amphibian" id="goliath-frog">Goliath Frog</div>
+        <div class="animal-card amphibian" id="pac-man-frog">Pac-Man Frog (Horned Frog)</div>
+        <div class="animal-card amphibian" id="african-clawed-frog">African Clawed Frog</div>
+        <div class="animal-card amphibian" id="surinam-toad">Surinam Toad</div>
+        <div class="animal-card amphibian" id="wallace-flying-frog">Wallace's Flying Frog</div>
+        <div class="animal-card amphibian" id="tomato-frog">Tomato Frog</div>
+        <div class="animal-card amphibian" id="white-tree-frog">White's Tree Frog</div>
+        <div class="animal-card amphibian" id="axolotl">Axolotl</div>
+        <div class="animal-card amphibian" id="caecilian">Caecilian</div>
+        <div class="animal-card amphibian" id="fire-bellied-toad">Fire-bellied Toad</div>
+        <div class="animal-card amphibian" id="bornean-flat-headed-frog">Bornean Flat-headed Frog</div>
+    </div>
+
+
+    <!-- ================= FRESHWATER & MARINE LIFE ================= -->
+    <div class="animal-category aquatic-category" id="freshwater-marine-life">
+        <h2 class="category-title">FRESHWATER & MARINE LIFE</h2>
+
+        <div class="animal-card aquatic" id="piranha">Piranha (Red-bellied)</div>
+        <div class="animal-card aquatic" id="arapaima">Arapaima</div>
+        <div class="animal-card aquatic" id="electric-eel">Electric Eel</div>
+        <div class="animal-card aquatic" id="clownfish">Clownfish</div>
+        <div class="animal-card aquatic" id="blue-tang">Blue Tang</div>
+        <div class="animal-card aquatic" id="moorish-idol">Moorish Idol</div>
+        <div class="animal-card aquatic" id="angelfish">Angelfish</div>
+        <div class="animal-card aquatic" id="butterflyfish">Butterflyfish</div>
+        <div class="animal-card aquatic" id="parrotfish">Parrotfish</div>
+        <div class="animal-card aquatic" id="lionfish">Lionfish</div>
+        <div class="animal-card aquatic" id="triggerfish">Triggerfish</div>
+        <div class="animal-card aquatic" id="boxfish">Boxfish</div>
+        <div class="animal-card aquatic" id="pufferfish">Pufferfish</div>
+        <div class="animal-card aquatic" id="mandarinfish">Mandarinfish</div>
+        <div class="animal-card aquatic" id="seahorse">Seahorse</div>
+        <div class="animal-card aquatic" id="manta-ray">Manta Ray</div>
+        <div class="animal-card aquatic" id="stingray">Stingray</div>
+        <div class="animal-card aquatic" id="bull-shark">Bull Shark</div>
+        <div class="animal-card aquatic" id="reef-shark">Reef Shark</div>
+        <div class="animal-card aquatic" id="whale-shark">Whale Shark</div>
+        <div class="animal-card aquatic" id="moray-eel">Moray Eel</div>
+        <div class="animal-card aquatic" id="discus-fish">Discus Fish</div>
+        <div class="animal-card aquatic" id="oscar-fish">Oscar Fish</div>
+        <div class="animal-card aquatic" id="guppy">Guppy</div>
+        <div class="animal-card aquatic" id="betta-fish">Betta Fish</div>
+        <div class="animal-card aquatic" id="arowana">Arowana</div>
+        <div class="animal-card aquatic" id="pink-river-dolphin">Pink River Dolphin (Boto)</div>
+        <div class="animal-card aquatic" id="manatee">Manatee</div>
+        <div class="animal-card aquatic" id="dugong">Dugong</div>
+        <div class="animal-card aquatic" id="octopus">Octopus (Blue-ringed, Mimic)</div>
+        <div class="animal-card aquatic" id="cuttlefish">Cuttlefish</div>
+        <div class="animal-card aquatic" id="giant-clam">Giant Clam</div>
+    </div>
+
+
+    <!-- ================= INSECTS & INVERTEBRATES ================= -->
+    <div class="animal-category insects-category" id="insects-arachnids-invertebrates">
+        <h2 class="category-title">INSECTS, ARACHNIDS & INVERTEBRATES</h2>
+
+        <div class="animal-card insect" id="blue-morpho-butterfly">Blue Morpho Butterfly</div>
+        <div class="animal-card insect" id="monarch-butterfly">Monarch Butterfly</div>
+        <div class="animal-card insect" id="birdwing-butterfly">Birdwing Butterfly</div>
+        <div class="animal-card insect" id="atlas-moth">Atlas Moth</div>
+        <div class="animal-card insect" id="hercules-beetle">Hercules Beetle</div>
+        <div class="animal-card insect" id="goliath-beetle">Goliath Beetle</div>
+        <div class="animal-card insect" id="leafcutter-ant">Leafcutter Ant</div>
+        <div class="animal-card insect" id="bullet-ant">Bullet Ant</div>
+        <div class="animal-card insect" id="army-ant">Army Ant</div>
+        <div class="animal-card insect" id="praying-mantis">Praying Mantis (Orchid Mantis)</div>
+        <div class="animal-card insect" id="stick-insect">Stick Insect (Walking Stick)</div>
+        <div class="animal-card insect" id="leaf-insect">Leaf Insect</div>
+        <div class="animal-card insect" id="cicada">Cicada</div>
+        <div class="animal-card insect" id="rhinoceros-beetle">Rhinoceros Beetle</div>
+        <div class="animal-card insect" id="titan-beetle">Titan Beetle</div>
+        <div class="animal-card insect" id="goliath-birdeater">Goliath Birdeater (Tarantula)</div>
+        <div class="animal-card insect" id="brazilian-wandering-spider">Brazilian Wandering Spider</div>
+        <div class="animal-card insect" id="golden-orb-weaver">Golden Orb-weaver</div>
+        <div class="animal-card insect" id="emperor-scorpion">Emperor Scorpion</div>
+        <div class="animal-card insect" id="giant-centipede">Giant Centipede</div>
+        <div class="animal-card insect" id="giant-millipede">Giant Millipede</div>
+        <div class="animal-card insect" id="giant-african-land-snail">Giant African Land Snail</div>
+        <div class="animal-card insect" id="hermit-crab">Hermit Crab</div>
+        <div class="animal-card insect" id="coconut-crab">Coconut Crab</div>
+    </div>
+
+</div>
+<!-- <div class="poster">
+       
+        <div class="list" id="Tropical" >  <a href="forest.html">Tropical</a></div>
+        <div class="list" id="Temperate">Temperate</div>
+        <div class="list" id="Boreal">Boreal</div>
+        
+    </div> -->
+<!-- The three main types of forests are tropical, temperate, and boreal (taiga), 
+each defined by climate, latitude, and characteristic vegetation. Tropical forests occur near the equator, 
+temperate forests in mid‑latitudes, and boreal forests in cold northern regions. -->

@@ -1,0 +1,158 @@
+
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    background: linear-gradient(135deg, #071b12, #123b25, #06140d);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* CATEGORY TITLE */
+.category-title {
+    text-align: center;
+    font-size: 65px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    color: #9cff70;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px rgba(100, 255, 100, 0.5);
+}
+
+/* AMPHIBIAN GRID CONTAINER */
+.amphibian-category {
+    width: 100%;
+    padding: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* AMPHIBIAN CARD */
+.amphibian-category .box {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    background: rgba(80, 255, 100, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(80, 255, 100, 0.25);
+    border-radius: 15px;
+
+    color: #9cff70;
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+/* AMPHIBIAN IMAGE */
+.amphibian-category .box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+
+    border-radius: 10px;
+    border: 1px solid rgba(80, 255, 100, 0.25);
+
+    transition: transform 0.5s ease;
+}
+
+/* AMPHIBIAN NAME */
+.amphibian-category .box h3 {
+    width: 100%;
+    padding: 15px 5px 5px;
+
+    font-size: 19px;
+    line-height: 1.5;
+    color: #9cff70;
+    text-align: center;
+}
+
+/* CARD HOVER */
+.amphibian-category .box:hover {
+    transform: translateY(-8px);
+
+    background: rgba(80, 255, 100, 0.15);
+
+    border-color: #9cff70;
+
+    box-shadow:
+        0 0 10px rgba(100, 255, 100, 0.5),
+        0 0 25px rgba(80, 255, 100, 0.25);
+
+}
+
+/* IMAGE ZOOM */
+.amphibian-category .box:hover img {
+    transform: scale(1.08);
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+
+    .amphibian-category {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .category-title {
+        font-size: 50px;
+    }
+
+    .amphibian-category .box img {
+        height: 200px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+
+    .amphibian-category {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .category-title {
+        font-size: 35px;
+    }
+
+    .amphibian-category .box img {
+        height: 160px;
+    }
+
+    .amphibian-category .box h3 {
+        font-size: 15px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 400px) {
+
+    .amphibian-category {
+        grid-template-columns: 1fr;
+    }
+
+    .amphibian-category .box img {
+        height: 220px;
+    }
+}

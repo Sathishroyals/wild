@@ -1,0 +1,100 @@
+body{
+    background-color: cadetblue;
+}
+/* AQUATIC ANIMALS CONTAINER */
+.aquatic-category {
+    width: 100%;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+/* AQUATIC ANIMAL CARD */
+.animal-card.aquatic {
+    min-width: 0;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+
+    color: white;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+/* AQUATIC ANIMAL IMAGE */
+.animal-card.aquatic img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+/* AQUATIC ANIMAL NAME */
+.animal-card.aquatic h3 {
+    width: 100%;
+    padding: 15px 5px 5px;
+    color: white;
+    font-size: 17px;
+}
+
+/* CARD HOVER EFFECT */
+.animal-card.aquatic:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* IMAGE ZOOM EFFECT */
+.animal-card.aquatic:hover img {
+    transform: scale(1.08);
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 1000px) {
+    .aquatic-category {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 650px) {
+    .aquatic-category {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .animal-card.aquatic img {
+        height: 160px;
+    }
+
+    .animal-card.aquatic h3 {
+        font-size: 14px;
+    }
+}
+
+/* SMALL MOBILE RESPONSIVE */
+@media (max-width: 400px) {
+    .aquatic-category {
+        grid-template-columns: 1fr;
+    }
+
+    .animal-card.aquatic img {
+        height: 220px;
+    }
+}

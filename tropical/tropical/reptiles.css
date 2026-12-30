@@ -1,0 +1,108 @@
+
+/* ===== BODY ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #071b12, #123b25, #06140d);
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    color: white;
+}
+
+/* ===== CATEGORY TITLE ===== */
+.category-title {
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 5px;
+    color: #c9f7a5;
+    margin: 30px 0 50px;
+    text-shadow: 0 0 15px rgba(100, 255, 100, 0.5);
+}
+
+/* ===== REPTILES GRID ===== */
+.reptiles-category {
+    width: 100%;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+/* ===== REPTILE CARD ===== */
+.animal-card.reptile {
+    min-width: 0;
+    padding: 15px;
+    background: rgba(180, 255, 180, 0.07);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(180, 255, 180, 0.2);
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s ease;
+}
+
+/* ===== CARD HOVER ===== */
+.animal-card.reptile:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #9cff70;
+    box-shadow: 0 12px 30px rgba(80, 255, 100, 0.25);
+}
+
+/* ===== REPTILE IMAGE ===== */
+.animal-card.reptile img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.6s ease;
+}
+
+/* ===== IMAGE ZOOM ===== */
+.animal-card.reptile:hover img {
+    transform: scale(1.08);
+}
+
+/* ===== REPTILE NAME ===== */
+.animal-card.reptile h3 {
+    color: #e0ffd0;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 15px;
+    padding: 5px;
+    letter-spacing: 0.5px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1000px) {
+    .reptiles-category {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .reptiles-category {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .category-title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 450px) {
+    .reptiles-category {
+        grid-template-columns: 1fr;
+    }
+
+    .animal-card.reptile img {
+        height: 250px;
+    }
+}
