@@ -1,0 +1,352 @@
+
+/* =========================================
+   GLOBAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #071b12, #102d20, #06140d);
+    color: #ffffff;
+    padding: 30px;
+}
+/* mainly */
+#mainly{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+/* tlttle */
+#tittle{
+    color: #e3a0ff;
+    text-align: center;
+    font-size: 50px;
+}
+
+/* indruduction */
+#int {
+    width: 70%;
+    min-height: 200px;
+    margin: 50px auto;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+#int h3 {
+    margin: 0;
+    line-height: 1.7;
+}
+
+/* =========================================
+   ANIMAL GRID CONTAINER
+========================================= */
+
+.animal-container {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+/* =========================================
+   CATEGORY TITLE - FULL WIDTH GRID FIX
+========================================= */
+#mammal h1{
+        width: 100%;
+
+    text-align: center;
+    font-size: 38px;
+    font-weight: 600;
+
+    color: #9cff70;
+
+    margin: 0;
+    padding: 15px;
+
+    border-bottom: 2px solid rgba(156, 255, 112, 0.5);
+
+    text-shadow: 0 0 15px rgba(100, 255, 100, 0.4);
+
+     grid-column: 1 / -1;
+    width: 100%;
+
+    display: block;
+    text-align: center;
+
+    margin: 30px 0;
+}
+.animal-container > div:has(> h1) {
+    grid-column: 1 / -1;
+    width: 100%;
+
+    display: block;
+    text-align: center;
+
+    margin: 30px 0;
+}
+
+.animal-container > div h1 {
+    width: 100%;
+
+    text-align: center;
+    font-size: 38px;
+    font-weight: 600;
+
+    color: #9cff70;
+
+    margin: 0;
+    padding: 15px;
+
+    border-bottom: 2px solid rgba(156, 255, 112, 0.5);
+
+    text-shadow: 0 0 15px rgba(100, 255, 100, 0.4);
+}
+
+
+/* =========================================
+   ANIMAL BOX
+========================================= */
+
+.box {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+
+    padding: 15px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+
+/* =========================================
+   CARD HOVER EFFECT
+========================================= */
+
+.box:hover {
+    transform: translateY(-8px) scale(1.02);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.4),
+        0 0 20px rgba(156, 255, 112, 0.2);
+
+    border-color: #9cff70;
+}
+
+
+/* =========================================
+   ANIMAL IMAGES
+========================================= */
+
+.box img {
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 12px;
+
+    transition: transform 0.5s ease;
+}
+
+.box:hover img {
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   ANIMAL NAMES
+========================================= */
+
+.box h3 {
+    margin-top: 12px;
+    padding: 8px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    color: #e8ffe0;
+
+    transition: color 0.3s ease;
+}
+
+.box:hover h3 {
+    color: #9cff70;
+}
+
+
+/* =========================================
+   MAMMAL COLOUR
+========================================= */
+
+.box.mammal {
+    background: rgba(100, 180, 100, 0.09);
+}
+
+.box.mammal:hover {
+    border-color: #8aff80;
+}
+
+
+/* =========================================
+   BIRD COLOUR
+========================================= */
+
+.box.bird {
+    background: rgba(80, 150, 255, 0.09);
+}
+
+.box.bird:hover {
+    border-color: #70caff;
+}
+
+.box.bird:hover h3 {
+    color: #70caff;
+}
+
+
+/* =========================================
+   REPTILE COLOUR
+========================================= */
+
+.box.reptile {
+    background: rgba(255, 180, 70, 0.09);
+}
+
+.box.reptile:hover {
+    border-color: #ffc46b;
+}
+
+.box.reptile:hover h3 {
+    color: #ffc46b;
+}
+
+
+/* =========================================
+   AMPHIBIAN COLOUR
+========================================= */
+
+.box.amphibian {
+    background: rgba(70, 220, 200, 0.09);
+}
+
+.box.amphibian:hover {
+    border-color: #65ffe0;
+}
+
+.box.amphibian:hover h3 {
+    color: #65ffe0;
+}
+
+
+/* =========================================
+   INSECT COLOUR
+========================================= */
+
+.box.insect {
+    background: rgba(210, 130, 255, 0.09);
+}
+
+.box.insect:hover {
+    border-color: #e3a0ff;
+}
+
+.box.insect:hover h3 {
+    color: #e3a0ff;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* LAPTOP */
+
+@media (max-width: 1100px) {
+
+    .animal-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .animal-container > div h1 {
+        font-size: 34px;
+    }
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .animal-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .animal-container > div h1 {
+        font-size: 30px;
+    }
+
+    .box img {
+        height: 180px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .animal-container {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .animal-container > div h1 {
+        font-size: 25px;
+    }
+
+    .box img {
+        height: 220px;
+    }
+}
