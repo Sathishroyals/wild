@@ -47,6 +47,33 @@ body {
     margin: 0;
     line-height: 1.7;
 }
+/* floating img */
+.floating-img {
+    position: fixed;
+    right: 25px;
+    bottom: 20px;
+    width: 100px;
+    height: 100px;
+    z-index: 999;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: 0.5s ease;
+}
+
+.floating-img.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.floating-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
 
 /* =========================================
    ANIMAL GRID CONTAINER

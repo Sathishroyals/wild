@@ -20,6 +20,9 @@
     These forests include oak, pine, fir, deodar and rhododendron woodlands.</h3></div>
 
     <div>
+        <div class="floating-img">
+    <a href="#mammal"><img src="images/3d arrow.png" alt="Forest"></a>
+</div>
         <!-- ==================== MAMMALS ==================== -->
 
 <div id="mammal"><h1>Mammals</h1></div>
@@ -720,5 +723,21 @@ India  -Eastern Himalayas	Red Panda, Takin, Serow, Clouded Leopard
 Nepal	-Red Panda, Snow Leopard, Himalayan Monal, Musk Deer
 Bhutan-	Red Panda, Takin, Golden Langur, Himalayan Black Bear
 Pakistan	-Markhor, Himalayan Ibex, Musk Deer, Brown Bear</div>
+
+<script>
+window.addEventListener("scroll", function() {
+
+    const floatingImg = document.querySelector(".floating-img");
+
+    if (window.scrollY > 200) {
+        floatingImg.classList.add("show");
+    } else {
+        floatingImg.classList.remove("show");
+    }
+
+});
+</script>
 </body>
+
+
 </html>
